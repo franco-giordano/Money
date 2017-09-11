@@ -49,7 +49,7 @@ if modo == "r":
            lendicttot = 1
         avrg = sum(dicttot) / lendicttot
 	
-        print("\nPromedio de balance: $" + str(avrg))
+        print("\nPromedio de balance: $", round(avrg))
         delta = []
         i = 0
         while i < (len(dicttot) -1):
